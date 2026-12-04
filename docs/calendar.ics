@@ -9,7 +9,7 @@ BEGIN:VEVENT
 SUMMARY:Concerto di Capodanno 2019
 DTSTART:20190101T164500Z
 DTEND:20190101T181500Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:665c68b97f23b865@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=7Cq6QppZWMw
 URL:https://www.youtube.com/watch?v=7Cq6QppZWMw
@@ -18,7 +18,7 @@ BEGIN:VEVENT
 SUMMARY:Schleifpunkt | Salon 1
 DTSTART:20210305T190000Z
 DTEND:20210305T203000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:b8663d787fa63b5f@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=rLBiKdwkcrU
 URL:https://www.youtube.com/watch?v=rLBiKdwkcrU
@@ -27,7 +27,7 @@ BEGIN:VEVENT
 SUMMARY:prova70
 DTSTART:20250120T155425Z
 DTEND:20250120T172425Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:7c3ce66c42855438@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=VWgihNOMZzI
 URL:https://www.youtube.com/watch?v=VWgihNOMZzI
@@ -36,7 +36,7 @@ BEGIN:VEVENT
 SUMMARY:prova70
 DTSTART:20250120T155516Z
 DTEND:20250120T172516Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:c36459db55344e2c@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=NK9fzYMEx64
 URL:https://www.youtube.com/watch?v=NK9fzYMEx64
@@ -45,7 +45,7 @@ BEGIN:VEVENT
 SUMMARY:prova70
 DTSTART:20250120T155548Z
 DTEND:20250120T172548Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:d0af7fe6b03415ac@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=Y7hVBCm53lM
 URL:https://www.youtube.com/watch?v=Y7hVBCm53lM
@@ -54,7 +54,7 @@ BEGIN:VEVENT
 SUMMARY:prova70
 DTSTART:20250120T155755Z
 DTEND:20250120T172755Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:4fa6fbdb078bcdd6@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=WV2kICdUgio
 URL:https://www.youtube.com/watch?v=WV2kICdUgio
@@ -63,7 +63,7 @@ BEGIN:VEVENT
 SUMMARY:Орган LIVE. Букстехуде
 DTSTART:20250915T120000Z
 DTEND:20250915T133000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:877b78998f37ec2e@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=clvKhf-D7Uc
 URL:https://www.youtube.com/watch?v=clvKhf-D7Uc
@@ -72,64 +72,16 @@ BEGIN:VEVENT
 SUMMARY:Орган LIVE. Поговори с гобоем
 DTSTART:20260406T120000Z
 DTEND:20260406T133000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:d836dee7fd3aa7e4@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=abLwX3Zh6Es
 URL:https://www.youtube.com/watch?v=abLwX3Zh6Es
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Amanda Lynn Bottoms\, mezzo & Eunjoo Jeon\, piano — LIVE
-DTSTART:20261202T003000Z
-DTEND:20261202T020000Z
-DTSTAMP:20261202T014500Z
-UID:70bc42f734633b36@concertscrape
-DESCRIPTION:https://www.youtube.com/watch?v=NxfLkZ5UeEY
-URL:https://www.youtube.com/watch?v=NxfLkZ5UeEY
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Amanda Lynn Bottoms\, mezzo and Eunjoo Jeon\, piano - Philadelphia
-  Chamber Music Society
-DTSTART:20261202T003000Z
-DTEND:20261202T020000Z
-DTSTAMP:20261202T014500Z
-UID:7aca242728014f66@concertscrape
-DESCRIPTION:https://www.pcmsconcerts.org/concerts/bottoms-jeon/
-URL:https://www.pcmsconcerts.org/concerts/bottoms-jeon/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Majel Connery: I Am a Cloud / Chanticleer\, a cappella choir
-DTSTART:20261203T180000Z
-DTEND:20261203T193000Z
-DTSTAMP:20261202T014500Z
-UID:d13f67b59d0ede73@concertscrape
-DESCRIPTION:https://www.youtube.com/watch?v=NSfm9MN9DUU
-URL:https://www.youtube.com/watch?v=NSfm9MN9DUU
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Christmas all over the World 2026  – Frankfurt Radio Symphony 
- LIVE
-DTSTART:20261203T183000Z
-DTEND:20261203T200000Z
-DTSTAMP:20261202T014500Z
-UID:397e576757e0b1e1@concertscrape
-DESCRIPTION:https://www.youtube.com/watch?v=XJIu3n73cug
-URL:https://www.youtube.com/watch?v=XJIu3n73cug
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:O/Modernt Chamber Orchestra and friends | Britten and Nico Muhly -
-  Live from Wigmore Hall
-DTSTART:20261203T200000Z
-DTEND:20261203T213000Z
-DTSTAMP:20261202T014500Z
-UID:408bfd4537a43eed@concertscrape
-DESCRIPTION:https://www.youtube.com/watch?v=FN18AAy4-c8
-URL:https://www.youtube.com/watch?v=FN18AAy4-c8
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Game on Symphony | Münchner Rundfunkorchester
 DTSTART:20261204T180000Z
 DTEND:20261204T193000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:a0a1f3f699c8103e@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=z6P1pgKSFR8
 URL:https://www.youtube.com/watch?v=z6P1pgKSFR8
@@ -139,7 +91,7 @@ SUMMARY:Leonkoro Quartet and Zeb Soanes | Britten and Purcell - Live from
  Wigmore Hall
 DTSTART:20261204T200000Z
 DTEND:20261204T213000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:02f01ede7c12ae10@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=7JNfT6Dd2UM
 URL:https://www.youtube.com/watch?v=7JNfT6Dd2UM
@@ -149,17 +101,27 @@ SUMMARY:LIVE: Halleluja - Händels Messias | WDR Sinfonieorchester | WDR R
  undfunkchor
 DTSTART:20261205T180000Z
 DTEND:20261205T193000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:5af13ab5ac083ee6@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=fe64B-wBg-U
 URL:https://www.youtube.com/watch?v=fe64B-wBg-U
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Concertos para a Juventude 8 | Obras de Dvorák\, Elgar\, Haydn\, 
+ Beethoven e Borodin
+DTSTART:20261206T140000Z
+DTEND:20261206T153000Z
+DTSTAMP:20261204T064139Z
+UID:684bbbd30c21ab4c@concertscrape
+DESCRIPTION:https://www.youtube.com/watch?v=PW1S33vn80M
+URL:https://www.youtube.com/watch?v=PW1S33vn80M
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Markson Piano Trio - Mayumi Fujikawa (violin) Richard Markson 
  (cello) Oliver Markson (piano) @St. Mary's Perivale
 DTSTART:20261206T150000Z
 DTEND:20261206T163000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:0b0fadb1fd1bafaf@concertscrape
 DESCRIPTION:https://www.youtube.com/@stmarysperivale2842
 URL:https://www.youtube.com/@stmarysperivale2842
@@ -169,7 +131,7 @@ SUMMARY:LIVE: Der Messias - Händel/Mozart | The Orchestra of the Eighteen
  th Century | NDR Vokalensemble
 DTSTART:20261206T190000Z
 DTEND:20261206T203000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:b0070f6366f7989f@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=oNeXU_4Y2cM
 URL:https://www.youtube.com/watch?v=oNeXU_4Y2cM
@@ -178,7 +140,7 @@ BEGIN:VEVENT
 SUMMARY:Le Grand Live Démos 2026 | Donnons pour démos
 DTSTART:20261208T173000Z
 DTEND:20261208T190000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:c5248dc3082cd7bb@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=WPQTDYwwWxw
 URL:https://www.youtube.com/watch?v=WPQTDYwwWxw
@@ -188,7 +150,7 @@ SUMMARY:Gustav Mahler | Sinfonie Nr.6 »Tragische« | Andrés Orozco-Estra
  da | Gürzenich-Orchester Köln
 DTSTART:20261208T190000Z
 DTEND:20261208T203000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:70c27628b982ff20@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=TObBmZu_gyw
 URL:https://www.youtube.com/watch?v=TObBmZu_gyw
@@ -198,7 +160,7 @@ SUMMARY:Virgil Thomson: My Shepherd Will Supply My Need / Chanticleer\, a
  cappella choir
 DTSTART:20261210T180000Z
 DTEND:20261210T193000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:feafae5f4ca95e79@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=mFipmEkteL4
 URL:https://www.youtube.com/watch?v=mFipmEkteL4
@@ -207,7 +169,7 @@ BEGIN:VEVENT
 SUMMARY:Frankfurt Radio Symphony LIVE: Philippe Jordan with Mahler 2
 DTSTART:20261211T190000Z
 DTEND:20261211T203000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:d96807859989c519@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=fHH2I9w6spI
 URL:https://www.youtube.com/watch?v=fHH2I9w6spI
@@ -217,7 +179,7 @@ SUMMARY:LIVE: Brahms & Strauss | Nikolai Lugansky | Juraj Valčuha | SWR S
  ymphonieorchester
 DTSTART:20261211T190000Z
 DTEND:20261211T203000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:3eeda57e9c52b0cd@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=e3Rs_fYo4Wg
 URL:https://www.youtube.com/watch?v=e3Rs_fYo4Wg
@@ -226,7 +188,7 @@ BEGIN:VEVENT
 SUMMARY:LIVE: Weihnachtskonzert | Yuval Weinberg | SWR Vokalensemble
 DTSTART:20261212T190000Z
 DTEND:20261212T203000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:06057ab04d84f7d9@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=kX9opi8Ol9s
 URL:https://www.youtube.com/watch?v=kX9opi8Ol9s
@@ -235,7 +197,7 @@ BEGIN:VEVENT
 SUMMARY:LIVE: Abenteurer - Măcelaru & Strauss | WDR Sinfonieorchester
 DTSTART:20261212T190000Z
 DTEND:20261212T203000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:0b5784aea74f45ff@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=pJhQwn9I1aw
 URL:https://www.youtube.com/watch?v=pJhQwn9I1aw
@@ -244,7 +206,7 @@ BEGIN:VEVENT
 SUMMARY:Byrd: Sing Joyfully unto God / Chanticleer\, a cappella choir
 DTSTART:20261217T180000Z
 DTEND:20261217T193000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:7e1be74f63d23ffe@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=dxGUScJh-Ps
 URL:https://www.youtube.com/watch?v=dxGUScJh-Ps
@@ -254,7 +216,7 @@ SUMMARY:Machaut: Gloria from Messe de Nostre Dame / Chanticleer\, a cappel
  la choir
 DTSTART:20261224T180000Z
 DTEND:20261224T193000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:de5cdf52b87d1f38@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=HJ_L-3UwroE
 URL:https://www.youtube.com/watch?v=HJ_L-3UwroE
@@ -264,7 +226,7 @@ SUMMARY:Live: Konzert zum Jahreswechsel | Christian Thielemann | Staatskap
  elle Berlin
 DTSTART:20261231T160000Z
 DTEND:20261231T173000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:cfc2859175bfc065@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=oo0PQ4l0oWU
 URL:https://www.youtube.com/watch?v=oo0PQ4l0oWU
@@ -274,7 +236,7 @@ SUMMARY:LIVE: Silvesterkonzert - Rosenkavalier & Nussknacker | WDR Sinfoni
  eorchester
 DTSTART:20261231T170000Z
 DTEND:20261231T183000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:d535d946f4e420dd@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=DRBYHrG57R0
 URL:https://www.youtube.com/watch?v=DRBYHrG57R0
@@ -283,7 +245,7 @@ BEGIN:VEVENT
 SUMMARY:Clara Neubauer\, violin & Oliver Neubauer\, violin — LIVE
 DTSTART:20270109T003000Z
 DTEND:20270109T020000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:c4ae1776066cd7f5@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=KhukRjl3bFA
 URL:https://www.youtube.com/watch?v=KhukRjl3bFA
@@ -293,7 +255,7 @@ SUMMARY:Clara Neubauer\, violin and Oliver Neubauer\, violin - Philadelphi
  a Chamber Music Society
 DTSTART:20270109T003000Z
 DTEND:20270109T020000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:c7b0a3d8ad36c491@concertscrape
 DESCRIPTION:https://www.pcmsconcerts.org/concerts/clara-neubauer-and-olive
  r-neubauer/
@@ -305,7 +267,7 @@ SUMMARY:LIVE: Tropical - Heiße Hits im kalten Winter I WDR Funkhausorches
  ter
 DTSTART:20270115T190000Z
 DTEND:20270115T203000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:8470305951637f98@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=xbQjpNWPoW8
 URL:https://www.youtube.com/watch?v=xbQjpNWPoW8
@@ -314,7 +276,7 @@ BEGIN:VEVENT
 SUMMARY:LIVE: Tänzerisch - Dvořák & Prokofjew | WDR Sinfonieorchester
 DTSTART:20270115T190000Z
 DTEND:20270115T203000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:979612f8f134eff0@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=LeJkW21vKWY
 URL:https://www.youtube.com/watch?v=LeJkW21vKWY
@@ -324,7 +286,7 @@ SUMMARY:Bartók: Mandarin | Wagner: Parsifal 3. Aufzug | Andrés Orozco-Es
  trada | Gürzenich-Orchester Köln
 DTSTART:20270119T180000Z
 DTEND:20270119T193000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:745d660c05453235@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=cE0NKqQW6co
 URL:https://www.youtube.com/watch?v=cE0NKqQW6co
@@ -334,7 +296,7 @@ SUMMARY:Geneva Lewis\, violin\; Jay Campbell\, cello\; & Jonathan Cohen\,
  harpsichord— LIVE
 DTSTART:20270123T003000Z
 DTEND:20270123T020000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:0bee4ffa83955515@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=nTmN3ubL4oQ
 URL:https://www.youtube.com/watch?v=nTmN3ubL4oQ
@@ -344,16 +306,54 @@ SUMMARY:Geneva Lewis\, violin\; Jay Campbell\, cello\; Jonathan Cohen\, ha
  rpsichord - Philadelphia Chamber Music Society
 DTSTART:20270123T003000Z
 DTEND:20270123T020000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:7c05cc7864041b60@concertscrape
 DESCRIPTION:https://www.pcmsconcerts.org/concerts/lewis-campbell-cohen/
 URL:https://www.pcmsconcerts.org/concerts/lewis-campbell-cohen/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:LIVE: Anna Lapwood: Symphonic Hollywood I WDR Funkhausorchester
+DTSTART:20270123T190000Z
+DTEND:20270123T203000Z
+DTSTAMP:20261204T064139Z
+UID:baa2dea59033bc31@concertscrape
+DESCRIPTION:https://www.youtube.com/watch?v=PwIMJB41F48
+URL:https://www.youtube.com/watch?v=PwIMJB41F48
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LIVE: Marie Jacquot - Bruckners Sechste | WDR Sinfonieorchester
+DTSTART:20270130T190000Z
+DTEND:20270130T203000Z
+DTSTAMP:20261204T064139Z
+UID:56d00fd278a6407e@concertscrape
+DESCRIPTION:https://www.youtube.com/watch?v=9YJDUIT0Qks
+URL:https://www.youtube.com/watch?v=9YJDUIT0Qks
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jonathan Biss\, piano: Lecture on Schubert I  — LIVE
+DTSTART:20270204T003000Z
+DTEND:20270204T020000Z
+DTSTAMP:20261204T064139Z
+UID:da552f78c7d2215b@concertscrape
+DESCRIPTION:https://www.youtube.com/watch?v=TS1fD_4aK28
+URL:https://www.youtube.com/watch?v=TS1fD_4aK28
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jonathan Biss Lecture on Schubert I - Philadelphia Chamber Music S
+ ociety
+DTSTART:20270204T003000Z
+DTEND:20270204T020000Z
+DTSTAMP:20261204T064139Z
+UID:cf9268fa8dc400ef@concertscrape
+DESCRIPTION:https://www.pcmsconcerts.org/concerts/biss-lecture-on-schubert
+ -i/
+URL:https://www.pcmsconcerts.org/concerts/biss-lecture-on-schubert-i/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Kim Kashkashian\, viola & Friends — LIVE
 DTSTART:20270207T190000Z
 DTEND:20270207T203000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:b1593dec025ffd0b@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=DQmLE5u2liI
 URL:https://www.youtube.com/watch?v=DQmLE5u2liI
@@ -364,7 +364,7 @@ SUMMARY:Kim Kashkashian\, viola\; Adam Newman\, viola\; Edward Luengo\, ce
   Chamber Music Society
 DTSTART:20270207T190000Z
 DTEND:20270207T203000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:14259903f7e98695@concertscrape
 DESCRIPTION:https://www.pcmsconcerts.org/concerts/kashkashian-and-friends-
  2027/
@@ -374,7 +374,7 @@ BEGIN:VEVENT
 SUMMARY:Maria Ioudenitch\, violin & Sahun Sam Hong\, piano — LIVE
 DTSTART:20270221T190000Z
 DTEND:20270221T203000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:707aa4f44854b5fb@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=njdCNiYj98A
 URL:https://www.youtube.com/watch?v=njdCNiYj98A
@@ -384,7 +384,7 @@ SUMMARY:Maria Ioudenitch\, violin and Sahun Sam Hong\, piano - Philadelphi
  a Chamber Music Society
 DTSTART:20270221T190000Z
 DTEND:20270221T203000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:2b21c15670ceb647@concertscrape
 DESCRIPTION:https://www.pcmsconcerts.org/concerts/ioudenitch-hong/
 URL:https://www.pcmsconcerts.org/concerts/ioudenitch-hong/
@@ -394,7 +394,7 @@ SUMMARY:Nicholas Phan\, tenor\; Tai Murray\, violin\; Karen Ouzounian\, ce
  llo\; & Myra Huang\, piano — LIVE
 DTSTART:20270227T003000Z
 DTEND:20270227T020000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:3fb224e799cc7620@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=XWYt-_raAmc
 URL:https://www.youtube.com/watch?v=XWYt-_raAmc
@@ -404,7 +404,7 @@ SUMMARY:Nicholas Phan\, tenor\; Tai Murray\, violin\; Karen Ouzounian\, ce
  llo\; Myra Huang\, piano - Philadelphia Chamber Music Society
 DTSTART:20270227T003000Z
 DTEND:20270227T020000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:13d01e9cf1194799@concertscrape
 DESCRIPTION:https://www.pcmsconcerts.org/concerts/phan-murray-ouzounian-hu
  ang/
@@ -414,7 +414,7 @@ BEGIN:VEVENT
 SUMMARY:Kobi Malkin\, violin & Shai Wosner\, piano — LIVE
 DTSTART:20270304T003000Z
 DTEND:20270304T020000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:18dbb8f0c5fe8fad@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=PexSb0-Vx8o
 URL:https://www.youtube.com/watch?v=PexSb0-Vx8o
@@ -424,16 +424,56 @@ SUMMARY:Kobi Malkin\, violin and Shai Wosner\, piano - Philadelphia Chambe
  r Music Society
 DTSTART:20270304T003000Z
 DTEND:20270304T020000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:c5be76f190f56dc4@concertscrape
 DESCRIPTION:https://www.pcmsconcerts.org/concerts/malkin-wosner/
 URL:https://www.pcmsconcerts.org/concerts/malkin-wosner/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Jonathan Biss\, piano: Lecture on Schubert II — LIVE
+DTSTART:20270311T003000Z
+DTEND:20270311T020000Z
+DTSTAMP:20261204T064139Z
+UID:fd74175a0f86e356@concertscrape
+DESCRIPTION:https://www.youtube.com/watch?v=s8boUv2kTQo
+URL:https://www.youtube.com/watch?v=s8boUv2kTQo
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jonathan Biss Lecture on Schubert II - Philadelphia Chamber Music 
+ Society
+DTSTART:20270311T003000Z
+DTEND:20270311T020000Z
+DTSTAMP:20261204T064139Z
+UID:6e556f5a44c7dabc@concertscrape
+DESCRIPTION:https://www.pcmsconcerts.org/concerts/biss-lecture-on-schubert
+ -ii/
+URL:https://www.pcmsconcerts.org/concerts/biss-lecture-on-schubert-ii/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jonathan Biss\, piano: Lecture on Schubert III  — LIVE
+DTSTART:20270314T180000Z
+DTEND:20270314T193000Z
+DTSTAMP:20261204T064139Z
+UID:0cef9a2b6f600537@concertscrape
+DESCRIPTION:https://www.youtube.com/watch?v=luyATxlR3lA
+URL:https://www.youtube.com/watch?v=luyATxlR3lA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jonathan Biss Lecture on Schubert III - Philadelphia Chamber Music
+  Society
+DTSTART:20270314T180000Z
+DTEND:20270314T193000Z
+DTSTAMP:20261204T064139Z
+UID:85a27f9855ef2816@concertscrape
+DESCRIPTION:https://www.pcmsconcerts.org/concerts/biss-lecture-on-schubert
+ -iii/
+URL:https://www.pcmsconcerts.org/concerts/biss-lecture-on-schubert-iii/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Musicians from Marlboro II — LIVE
 DTSTART:20270316T233000Z
 DTEND:20270317T010000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:45bf7b0ef02ee508@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=MySjQSyiG_A
 URL:https://www.youtube.com/watch?v=MySjQSyiG_A
@@ -442,7 +482,7 @@ BEGIN:VEVENT
 SUMMARY:Musicians from Marlboro II - Philadelphia Chamber Music Society
 DTSTART:20270316T233000Z
 DTEND:20270317T010000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:633eed0396c584a0@concertscrape
 DESCRIPTION:https://www.pcmsconcerts.org/concerts/musicians-from-marlboro-
  ii-2027/
@@ -453,7 +493,7 @@ SUMMARY:Elissa Lee Koljonen\, violin\; Roberto Díaz\, viola\; Yumi Kendal
  l\, cello\; & Ying Li\, piano — LIVE
 DTSTART:20270321T180000Z
 DTEND:20270321T193000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:44ecdba74db16f9f@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=FTD0q3mg_9I
 URL:https://www.youtube.com/watch?v=FTD0q3mg_9I
@@ -463,7 +503,7 @@ SUMMARY:Elissa Lee Koljonen\, violin\; Roberto Díaz\, viola\; Yumi Kendal
  l\, cello\; Ying Li\, piano - Philadelphia Chamber Music Society
 DTSTART:20270321T180000Z
 DTEND:20270321T193000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:9dcc6e237aa140a5@concertscrape
 DESCRIPTION:https://www.pcmsconcerts.org/concerts/kolojen-diaz-kendall-li/
 URL:https://www.pcmsconcerts.org/concerts/kolojen-diaz-kendall-li/
@@ -472,7 +512,7 @@ BEGIN:VEVENT
 SUMMARY:Elizabeth Masoudnia\, english horn & Friends — LIVE
 DTSTART:20270412T233000Z
 DTEND:20270413T010000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:404b133f65d49fc0@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=-IZVYoDenw4
 URL:https://www.youtube.com/watch?v=-IZVYoDenw4
@@ -482,16 +522,36 @@ SUMMARY:Elizabeth Masoudnia\, english horn & Friends - Philadelphia Chambe
  r Music Society
 DTSTART:20270412T233000Z
 DTEND:20270413T010000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:4edc48562d7af110@concertscrape
 DESCRIPTION:https://www.pcmsconcerts.org/concerts/masoudnia-and-friends/
 URL:https://www.pcmsconcerts.org/concerts/masoudnia-and-friends/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Jonathan Biss\, piano: Lecture on Schubert IV  — LIVE
+DTSTART:20270414T233000Z
+DTEND:20270415T010000Z
+DTSTAMP:20261204T064139Z
+UID:3693c868a0ec78e2@concertscrape
+DESCRIPTION:https://www.youtube.com/watch?v=0B3u7Db7EkQ
+URL:https://www.youtube.com/watch?v=0B3u7Db7EkQ
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jonathan Biss Lecture on Schubert IV - Philadelphia Chamber Music 
+ Society
+DTSTART:20270414T233000Z
+DTEND:20270415T010000Z
+DTSTAMP:20261204T064139Z
+UID:730ee939793b93c2@concertscrape
+DESCRIPTION:https://www.pcmsconcerts.org/concerts/biss-lecture-on-schubert
+ -iv/
+URL:https://www.pcmsconcerts.org/concerts/biss-lecture-on-schubert-iv/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Musicians from Marlboro III — LIVE
 DTSTART:20270504T233000Z
 DTEND:20270505T010000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:be3c71bcb95c4e79@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=f9FP0pTDF0Q
 URL:https://www.youtube.com/watch?v=f9FP0pTDF0Q
@@ -500,7 +560,7 @@ BEGIN:VEVENT
 SUMMARY:Musicians from Marlboro III - Philadelphia Chamber Music Society
 DTSTART:20270504T233000Z
 DTEND:20270505T010000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:0f68a1f2c087a504@concertscrape
 DESCRIPTION:https://www.pcmsconcerts.org/concerts/musicians-from-marlboro-
  iii-2027/
@@ -511,7 +571,7 @@ BEGIN:VEVENT
 SUMMARY:Lucy Fitz Gibbon\, soprano & Alexi Kenney\, violin — LIVE
 DTSTART:20270516T180000Z
 DTEND:20270516T193000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:a0ef42202e57cf13@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=OepfT11ilUc
 URL:https://www.youtube.com/watch?v=OepfT11ilUc
@@ -521,7 +581,7 @@ SUMMARY:Lucy Fitz Gibbon\, soprano and Alexi Kenney\, violin - Philadelphi
  a Chamber Music Society
 DTSTART:20270516T180000Z
 DTEND:20270516T193000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:6dc9b9edfaf68ada@concertscrape
 DESCRIPTION:https://www.pcmsconcerts.org/concerts/fitz-gibbon-kenney-2027/
 URL:https://www.pcmsconcerts.org/concerts/fitz-gibbon-kenney-2027/
@@ -531,7 +591,7 @@ SUMMARY:Hindemith Violinkonzert|Bartók Orchesterkonzert|F. P. Zimmermann|
  Gürzenich-Orchester|Orozco-Estrada
 DTSTART:20270525T180000Z
 DTEND:20270525T193000Z
-DTSTAMP:20261202T014500Z
+DTSTAMP:20261204T064139Z
 UID:6c11d37ce28939c9@concertscrape
 DESCRIPTION:https://www.youtube.com/watch?v=RY1gjxtKvdk
 URL:https://www.youtube.com/watch?v=RY1gjxtKvdk
